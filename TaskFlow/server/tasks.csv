@@ -1,0 +1,9 @@
+id,projectId,title,description,status,priority,assignee,dueDate
+T001,P001,Design Mockups,Create wireframes and high-fidelity mockups,done,high,alice@example.com,2024-02-01
+T002,P001,Frontend Development,Implement responsive UI components,in-progress,high,bob@example.com,2024-03-01
+T003,P001,SEO Audit,Audit and optimize pages for search engines,todo,medium,carol@example.com,2024-03-15
+T004,P002,UI/UX Design,Design mobile app screens and user flows,done,high,alice@example.com,2024-02-15
+T005,P002,iOS Development,Build native iOS features using React Native,in-progress,high,dave@example.com,2024-04-01
+T006,P002,Android Testing,QA testing on Android devices,todo,medium,eve@example.com,2024-04-15
+T007,P003,OAuth Setup,Implement OAuth2 for payment gateway,done,high,bob@example.com,2024-01-20
+T008,P003,Analytics Dashboard,Build reporting dashboard from analytics API,done,low,carol@example.com,2024-01-30
